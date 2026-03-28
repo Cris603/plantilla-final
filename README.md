@@ -764,4 +764,5 @@ Antes de hacer commit, verificar:
  
 ```shell
 php artisan test --parallel
-```
+```#   p a r c i a l 2 b a c k e n d a n d f r o n t e n d  
+ 
